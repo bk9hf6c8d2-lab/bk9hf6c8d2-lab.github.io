@@ -1,4 +1,12 @@
 {
+  "1017": {
+    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
+    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
+    "store": "AMAZON",
+    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
+    "discount": 20,
+    "coupon": ""
+  },
   "1002": {
     "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
