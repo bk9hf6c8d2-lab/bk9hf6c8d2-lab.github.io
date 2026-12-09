@@ -1,5 +1,44 @@
 [
   {
+    "urun_id": "1575470295",
+    "baslik": "Kiwi KTM-2919 Dijital 2200 W Cam Çay Makinesi",
+    "magaza": "TEKNOSA",
+    "kategori": "mutfak_kahve",
+    "fiyat": 1299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678",
+    "img_url": "https://cdn.akakce.com/x/kiwi/kiwi-ktm-2919-dijital-2200-w-cam.jpg",
+    "son_ts": 1796852148.5856702,
+    "kod": "1014"
+  },
+  {
+    "urun_id": "ty_309a5acda381",
+    "baslik": "Embeauty 9 Aktifli Saç Dökülmesine Karşı Hızlı Saç Uzatan & Onarıcı Dolgunlaştırıcı Besleyici Şampuan 400 ML",
+    "magaza": "TRENDYOL",
+    "kategori": "market_sarf",
+    "fiyat": 398.8,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526",
+    "img_url": "https://cdn.dsmcdn.com/ty1989/prod/QC_ENRICHMENT/20261026/14/9d6dcde4-38db-3803-b6db-9893ee3be680/1_org_zoom.jpg",
+    "son_ts": 1796852143.3292205,
+    "kod": "1013"
+  },
+  {
+    "urun_id": "ty_3b3727dfd5bd",
+    "baslik": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
+    "magaza": "TRENDYOL",
+    "kategori": "market_sarf",
+    "fiyat": 388.68,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
+    "img_url": "https://cdn.dsmcdn.com/ty2053/prod/QC_ENRICHMENT/20261208/21/7f1a0540-c5ce-3fe3-b885-0a33be9bdff0/1_org_zoom.jpg",
+    "son_ts": 1796852137.1454008,
+    "kod": "1012"
+  },
+  {
     "urun_id": "1082995",
     "baslik": "Tefal Fresh Express Max Çok İşlevli 200 W Doğrayıcı",
     "magaza": "HEPSİBURADA",
