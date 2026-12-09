@@ -1,5 +1,31 @@
 [
   {
+    "urun_id": "739796220",
+    "baslik": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "magaza": "TEKNOSA",
+    "kategori": "diger",
+    "fiyat": 1999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 23,
+    "url": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
+    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be230-5-port-3600-mbps.jpg",
+    "son_ts": 1796855701.3644059,
+    "kod": "1002"
+  },
+  {
+    "urun_id": "ty_94e91a9f3ade",
+    "baslik": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
+    "magaza": "TRENDYOL",
+    "kategori": "ev_yasam",
+    "fiyat": 2595.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+    "img_url": "https://cdn.dsmcdn.com/ty1000397/product/media/images/prod/PIM/20260518/12/4359ee79-3212-4846-8d85-3404794fd947/1_org_zoom.jpg",
+    "son_ts": 1796855696.072126,
+    "kod": "1016"
+  },
+  {
     "urun_id": "925262493",
     "baslik": "Inno3D RTX 5080 X3 N50803-16D7-176068N 256 Bit GDDR7 16 GB Ekran Kartı",
     "magaza": "TRENDYOL",
@@ -154,19 +180,6 @@
     "img_url": "https://m.media-amazon.com/images/I/71K+YpFkvpL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796821442.575266,
     "kod": "1001"
-  },
-  {
-    "urun_id": "739796220",
-    "baslik": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "magaza": "TEKNOSA",
-    "kategori": "diger",
-    "fiyat": 1999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 23,
-    "url": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
-    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be230-5-port-3600-mbps.jpg",
-    "son_ts": 1796810637.2458417,
-    "kod": "1002"
   },
   {
     "urun_id": "amz_B0DSWJ6CWT",
