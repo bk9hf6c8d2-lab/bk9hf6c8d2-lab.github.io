@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "amz_B0002E4Z8M",
+    "baslik": "Shure SM7B Dinamik Stüdyo Vokal Mikrofonu, 50Hz - 20 kHz",
+    "magaza": "AMAZON",
+    "kategori": "hobi_hediye",
+    "fiyat": 31999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0002E4Z8M",
+    "img_url": "https://m.media-amazon.com/images/I/71LYHO3+wnL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796933104.178375,
+    "kod": "1066",
+    "kategori_ad": "Hobi Hediye"
+  },
+  {
+    "urun_id": "amz_B0CX9BRJ3F",
+    "baslik": "Hawk Gaming Chair Fame Silver Kumaş Oyuncu Koltuğu",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 10499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0CX9BRJ3F",
+    "img_url": "https://m.media-amazon.com/images/I/61X5qibrwgL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796933097.8957589,
+    "kod": "1065",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "tg_499381816e93",
     "baslik": "GIGABYTE ANAKART AMD AM5 MATX B850M EAGLE WF7",
     "magaza": "AMAZON",
