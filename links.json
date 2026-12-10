@@ -1,4 +1,20 @@
 {
+  "1050": {
+    "target": "https://www.amazon.com.tr/dp/B0GPD7Y2XT?tag=netfirsattr-21&ascsubtag=__SRC___1050",
+    "raw": "https://www.amazon.com.tr/dp/B0GPD7Y2XT",
+    "store": "AMAZON",
+    "title": "Men Perfect Schwarzkopf Men Perfect Saç Boyası 70- Koyu Kahve-Kolay Ve Hızlı Beyaz Kapama - 3 Adet",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1049": {
+    "target": "https://www.amazon.com.tr/dp/B0GPDGCSY2?tag=netfirsattr-21&ascsubtag=__SRC___1049",
+    "raw": "https://www.amazon.com.tr/dp/B0GPDGCSY2",
+    "store": "AMAZON",
+    "title": "Schwarzkopf Men Perfect 60 Kahve Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
+    "discount": 34,
+    "coupon": ""
+  },
   "1048": {
     "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
