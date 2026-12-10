@@ -1,5 +1,44 @@
 [
   {
+    "urun_id": "517445233",
+    "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
+    "magaza": "TEKNOSA",
+    "kategori": "diger",
+    "fiyat": 2399.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
+    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
+    "son_ts": 1796868246.5316334,
+    "kod": "1036"
+  },
+  {
+    "urun_id": "ty_8f68886f04a0",
+    "baslik": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 95205.64,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
+    "img_url": "https://cdn.dsmcdn.com/ty129/product/media/images/20210615/10/101119489/188984286/1/1_org_zoom.jpg",
+    "son_ts": 1796868241.6115146,
+    "kod": "1020"
+  },
+  {
+    "urun_id": "1063685552",
+    "baslik": "MSI RTX 5060 TI 16G Shadow 2X OC Plus G506T-16S2CP 128 Bit GDDR7 16 GB Ekran Kartı",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 41359.06,
+    "eski_fiyat": 0.0,
+    "indirim": 23,
+    "url": "https://www.hepsiburada.com/msi-vga-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-rtx5060ti-16gb-gddr7-128b-dx12-pcie-5-0-x16-3xdp-1xhdmi-p-HBCV00009JQZK2",
+    "img_url": "https://cdn.akakce.com/x/msi/msi-rtx-5060-ti-16g-shadow-2x-oc-plus-g506t-16s2cp-128-bit-gddr7-16-gb.jpg",
+    "son_ts": 1796868236.3537638,
+    "kod": "1035"
+  },
+  {
     "urun_id": "hb_HBCV00006SQNPK",
     "baslik": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
     "magaza": "HEPSIBURADA",
