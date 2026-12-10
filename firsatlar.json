@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "1157621956",
+    "baslik": "Braun FS1000 Mini Tüy Alma Makinesi",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1225.0,
+    "eski_fiyat": 0.0,
+    "indirim": 18,
+    "url": "https://www.pazarama.com/braun-fs1000-mini-yuz-tuy-alma-makinesi-pil-ve-temizleme-fircasi-seyahat-boy-kablosuz-kullanim-p-8006530193863",
+    "img_url": "https://cdn.akakce.com/x/braun/braun-fs1000-mini-tuy-alma-makinesi.jpg",
+    "son_ts": 1796943955.3447452,
+    "kod": "1074",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "tg_4a54dde32121",
     "baslik": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz Yapışmaz Çeyiz Paketi (20/22/26/26 cm)",
     "magaza": "AMAZON",
@@ -824,19 +838,5 @@
     "son_ts": 1796848487.3099258,
     "kod": "1007",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "908526939",
-    "baslik": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti",
-    "magaza": "HEPSİBURADA",
-    "kategori": "market_sarf",
-    "fiyat": 15990.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.hepsiburada.com/haustier-cb001-akilli-otomatik-kedi-tuvaleti-app-ile-kontrol-75lt-ic-hazne-7lt-cop-haznesi-p-HBCV00007IRHLL",
-    "img_url": "https://cdn.akakce.com/x/haustier/haustier-cb001-akilli-otomatik.jpg",
-    "son_ts": 1796848481.094301,
-    "kod": "1006",
-    "kategori_ad": "Market & Sarf"
   }
 ]
