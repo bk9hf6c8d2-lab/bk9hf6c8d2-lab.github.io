@@ -1,5 +1,31 @@
 [
   {
+    "urun_id": "amz_B07NZCS7T5",
+    "baslik": "CAMPER Erkek Chasis Sport Deri Bilekli Bot, Siyah, 41",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 4748.52,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B07NZCS7T5",
+    "img_url": "https://m.media-amazon.com/images/I/71F9ULaxs8L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796882616.6491163,
+    "kod": "1047"
+  },
+  {
+    "urun_id": "amz_B0080Q15RI",
+    "baslik": "Dolomite Cinquantaquattro High FG GTX Bot Erkek",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 8209.7,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0080Q15RI",
+    "img_url": "https://m.media-amazon.com/images/I/61rzzaFD+sL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796882612.909262,
+    "kod": "1046"
+  },
+  {
     "urun_id": "amz_B01KK4W0N0",
     "baslik": "Dolomite Cinquantaquattro High FG GTX Erkek Bot",
     "magaza": "AMAZON",
@@ -362,31 +388,5 @@
     "img_url": "https://cdn.dsmcdn.com/ty1768/prod/QC_PREP/20251009/15/0d2bf34b-130c-32e4-aad7-ac1f9d0bd1cb/1_org_zoom.jpg",
     "son_ts": 1796848497.6909215,
     "kod": "1009"
-  },
-  {
-    "urun_id": "246055690",
-    "baslik": "Philips Azur DST7510/80 7500 Serisi 3200 W Buharlı Ütü",
-    "magaza": "HEPSİBURADA",
-    "kategori": "ev_yasam",
-    "fiyat": 3982.5,
-    "eski_fiyat": 0.0,
-    "indirim": 14,
-    "url": "https://www.hepsiburada.com/philips-7500-serisi-buharli-utu-3200w-55-g-dk-surekli-buhar-steamglide-elite-260-g-sok-buhar-mavi-altin-rengi-dst7510-80-p-HBCV00003MWUIQ",
-    "img_url": "https://cdn.akakce.com/x/philips/philips-dst7510-80-azur-7500-serisi.jpg",
-    "son_ts": 1796848492.8867166,
-    "kod": "1008"
-  },
-  {
-    "urun_id": "ty_92ba76171d9d",
-    "baslik": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
-    "magaza": "TRENDYOL",
-    "kategori": "teknoloji",
-    "fiyat": 5646.3,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593",
-    "img_url": "https://cdn.dsmcdn.com/ty1827/prod/QC_ENRICHMENT/20260219/15/55e3ecd6-c0dd-393b-9c4f-008f7b694643/1_org_zoom.jpg",
-    "son_ts": 1796848487.3099258,
-    "kod": "1007"
   }
 ]
