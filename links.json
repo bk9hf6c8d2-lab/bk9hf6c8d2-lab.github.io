@@ -1,10 +1,194 @@
 {
+  "1048": {
+    "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
+    "store": "N11",
+    "title": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
+    "discount": 40,
+    "coupon": ""
+  },
+  "1014": {
+    "target": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678",
+    "store": "TEKNOSA",
+    "title": "Kiwi KTM-2919 Dijital 2200 W Cam Çay Makinesi",
+    "discount": 25,
+    "coupon": ""
+  },
+  "1026": {
+    "target": "https://www.amazon.com.tr/dp/B07RZRBXSP?tag=netfirsattr-21&ascsubtag=__SRC___1026",
+    "raw": "https://www.amazon.com.tr/dp/B07RZRBXSP",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1025": {
+    "target": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342",
+    "store": "TRENDYOL",
+    "title": "İnowia YUZA-Eyeliner Stamp-Siyah-Çift Taraflı Suya dayanıklı",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1024": {
+    "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
+    "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1010": {
+    "target": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641",
+    "store": "TRENDYOL",
+    "title": "PHELSİUM Dökülme Karşıtı ve Geç Uzayan Saçlar için Yağlanma Karşıtı Onarıcı ve Besleyici Kemik İliği Bakım Şampuanı 500 ",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1013": {
+    "target": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526",
+    "store": "TRENDYOL",
+    "title": "Embeauty 9 Aktifli Saç Dökülmesine Karşı Hızlı Saç Uzatan & Onarıcı Dolgunlaştırıcı Besleyici Şampuan 400 ML",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1023": {
+    "target": "https://www.amazon.com.tr/dp/B0DVTCWTDW?tag=netfirsattr-21&ascsubtag=__SRC___1023",
+    "raw": "https://www.amazon.com.tr/dp/B0DVTCWTDW",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1012": {
+    "target": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
+    "store": "TRENDYOL",
+    "title": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
+    "discount": 20,
+    "coupon": ""
+  },
   "1052": {
     "target": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2?tag=netfirsattr-21&ascsubtag=__SRC___1052",
     "raw": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2",
     "store": "AMAZON",
     "title": "GamePower Aero Ultra Siyah Triple Mode (Kablosuz/Bluetooth/2.4G) Gaming (Oyuncu) Kulaklık",
     "discount": 50,
+    "coupon": ""
+  },
+  "1033": {
+    "target": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
+    "store": "HEPSIBURADA",
+    "title": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1018": {
+    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
+    "store": "TRENDYOL",
+    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1022": {
+    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
+    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
+    "store": "AMAZON",
+    "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
+    "discount": 41,
+    "coupon": ""
+  },
+  "1004": {
+    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
+    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
+    "store": "AMAZON",
+    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1009": {
+    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
+    "store": "TRENDYOL",
+    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1001": {
+    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
+    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
+    "store": "AMAZON",
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+    "discount": 32,
+    "coupon": ""
+  },
+  "1007": {
+    "target": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593",
+    "store": "TRENDYOL",
+    "title": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1016": {
+    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+    "store": "TRENDYOL",
+    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1044": {
+    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
+    "store": "TRENDYOL",
+    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1021": {
+    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
+    "store": "TRENDYOL",
+    "title": "Apple iPhone 18 Pro 256GB Burgundy",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1020": {
+    "target": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
+    "store": "TRENDYOL",
+    "title": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1017": {
+    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
+    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
+    "store": "AMAZON",
+    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1043": {
+    "target": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
+    "store": "TRENDYOL",
+    "title": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1036": {
+    "target": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
+    "store": "TEKNOSA",
+    "title": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
+    "discount": 33,
     "coupon": ""
   },
   "1051": {
@@ -15,12 +199,12 @@
     "discount": 50,
     "coupon": ""
   },
-  "1044": {
-    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
-    "store": "TRENDYOL",
-    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "discount": 50,
+  "1002": {
+    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
+    "store": "TEKNOSA",
+    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "discount": 23,
     "coupon": ""
   },
   "1050": {
@@ -37,22 +221,6 @@
     "store": "AMAZON",
     "title": "Schwarzkopf Men Perfect 60 Kahve Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
     "discount": 34,
-    "coupon": ""
-  },
-  "1048": {
-    "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
-    "store": "N11",
-    "title": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
-    "discount": 34,
-    "coupon": ""
-  },
-  "1017": {
-    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
-    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
-    "store": "AMAZON",
-    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
-    "discount": 20,
     "coupon": ""
   },
   "1047": {
@@ -79,22 +247,6 @@
     "discount": 20,
     "coupon": ""
   },
-  "1043": {
-    "target": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
-    "store": "TRENDYOL",
-    "title": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1025": {
-    "target": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342",
-    "store": "TRENDYOL",
-    "title": "İnowia YUZA-Eyeliner Stamp-Siyah-Çift Taraflı Suya dayanıklı",
-    "discount": 20,
-    "coupon": ""
-  },
   "1042": {
     "target": "https://www.amazon.com.tr/dp/B0H5RB4X28?tag=netfirsattr-21&ascsubtag=__SRC___1042",
     "raw": "https://www.amazon.com.tr/dp/B0H5RB4X28",
@@ -117,30 +269,6 @@
     "store": "AMAZON",
     "title": "Camper Erkek Roku Ayakkabı Çok Renkli 40 EU",
     "discount": 20,
-    "coupon": ""
-  },
-  "1036": {
-    "target": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
-    "store": "TEKNOSA",
-    "title": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1021": {
-    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
-    "store": "TRENDYOL",
-    "title": "Apple iPhone 18 Pro 256GB Burgundy",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1022": {
-    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
-    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
-    "store": "AMAZON",
-    "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
-    "discount": 41,
     "coupon": ""
   },
   "1039": {
@@ -175,28 +303,12 @@
     "discount": 21,
     "coupon": ""
   },
-  "1020": {
-    "target": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
-    "store": "TRENDYOL",
-    "title": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
-    "discount": 20,
-    "coupon": ""
-  },
   "1035": {
     "target": "https://www.hepsiburada.com/msi-vga-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-rtx5060ti-16gb-gddr7-128b-dx12-pcie-5-0-x16-3xdp-1xhdmi-p-HBCV00009JQZK2?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/msi-vga-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-rtx5060ti-16gb-gddr7-128b-dx12-pcie-5-0-x16-3xdp-1xhdmi-p-HBCV00009JQZK2",
     "store": "HEPSIBURADA",
     "title": "MSI RTX 5060 TI 16G Shadow 2X OC Plus G506T-16S2CP 128 Bit GDDR7 16 GB Ekran Kartı",
     "discount": 23,
-    "coupon": ""
-  },
-  "1033": {
-    "target": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
-    "store": "HEPSIBURADA",
-    "title": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
-    "discount": 20,
     "coupon": ""
   },
   "1019": {
@@ -253,118 +365,6 @@
     "store": "TEKNOSA",
     "title": "",
     "discount": 0,
-    "coupon": ""
-  },
-  "1014": {
-    "target": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678",
-    "store": "TEKNOSA",
-    "title": "Kiwi KTM-2919 Dijital 2200 W Cam Çay Makinesi",
-    "discount": 25,
-    "coupon": ""
-  },
-  "1026": {
-    "target": "https://www.amazon.com.tr/dp/B07RZRBXSP?tag=netfirsattr-21&ascsubtag=__SRC___1026",
-    "raw": "https://www.amazon.com.tr/dp/B07RZRBXSP",
-    "store": "AMAZON",
-    "title": "",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1024": {
-    "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
-    "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
-    "store": "AMAZON",
-    "title": "",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1010": {
-    "target": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641",
-    "store": "TRENDYOL",
-    "title": "PHELSİUM Dökülme Karşıtı ve Geç Uzayan Saçlar için Yağlanma Karşıtı Onarıcı ve Besleyici Kemik İliği Bakım Şampuanı 500 ",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1013": {
-    "target": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526",
-    "store": "TRENDYOL",
-    "title": "Embeauty 9 Aktifli Saç Dökülmesine Karşı Hızlı Saç Uzatan & Onarıcı Dolgunlaştırıcı Besleyici Şampuan 400 ML",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1023": {
-    "target": "https://www.amazon.com.tr/dp/B0DVTCWTDW?tag=netfirsattr-21&ascsubtag=__SRC___1023",
-    "raw": "https://www.amazon.com.tr/dp/B0DVTCWTDW",
-    "store": "AMAZON",
-    "title": "",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1012": {
-    "target": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
-    "store": "TRENDYOL",
-    "title": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1018": {
-    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
-    "store": "TRENDYOL",
-    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1004": {
-    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
-    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
-    "store": "AMAZON",
-    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1009": {
-    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
-    "store": "TRENDYOL",
-    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1001": {
-    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
-    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "store": "AMAZON",
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "discount": 32,
-    "coupon": ""
-  },
-  "1007": {
-    "target": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593",
-    "store": "TRENDYOL",
-    "title": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1016": {
-    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
-    "store": "TRENDYOL",
-    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1002": {
-    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
-    "store": "TEKNOSA",
-    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "discount": 23,
     "coupon": ""
   },
   "1015": {

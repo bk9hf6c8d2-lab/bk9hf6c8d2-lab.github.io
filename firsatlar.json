@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "398445444",
+    "baslik": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 1602.0,
+    "eski_fiyat": 0.0,
+    "indirim": 40,
+    "url": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
+    "img_url": "https://cdn.akakce.com/taris/taris-naturel-kuzey-ege-sizma-5-lt-x.jpg",
+    "son_ts": 1796912296.5215406,
+    "kod": "1048",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "tg_8e38ffe34587",
     "baslik": "GamePower Aero Ultra Siyah Triple Mode (Kablosuz/Bluetooth/2.4G) Gaming (Oyuncu) Kulaklık",
     "magaza": "AMAZON",
@@ -68,20 +82,6 @@
     "son_ts": 1796891641.1282012,
     "kod": "1049",
     "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "398445444",
-    "baslik": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 1780.0,
-    "eski_fiyat": 0.0,
-    "indirim": 34,
-    "url": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
-    "img_url": "https://cdn.akakce.com/taris/taris-naturel-kuzey-ege-sizma-5-lt-x.jpg",
-    "son_ts": 1796889867.6356695,
-    "kod": "1048",
-    "kategori_ad": "Market & Sarf"
   },
   {
     "urun_id": "amz_B07NZCS7T5",
