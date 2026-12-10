@@ -1,5 +1,18 @@
 [
   {
+    "urun_id": "517445233",
+    "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
+    "magaza": "TEKNOSA",
+    "kategori": "diger",
+    "fiyat": 2399.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
+    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
+    "son_ts": 1796875581.3718433,
+    "kod": "1036"
+  },
+  {
     "urun_id": "ty_84a2cf001471",
     "baslik": "Apple iPhone 18 Pro 256GB Burgundy",
     "magaza": "TRENDYOL",
@@ -76,19 +89,6 @@
     "img_url": "https://cdn.akakce.com/x/rampage/rampage-kl-r32-ashina-kumas.jpg",
     "son_ts": 1796870909.616989,
     "kod": "1034"
-  },
-  {
-    "urun_id": "517445233",
-    "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
-    "magaza": "TEKNOSA",
-    "kategori": "diger",
-    "fiyat": 2399.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
-    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
-    "son_ts": 1796868246.5316334,
-    "kod": "1036"
   },
   {
     "urun_id": "ty_8f68886f04a0",
