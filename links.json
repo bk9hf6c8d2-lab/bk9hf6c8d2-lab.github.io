@@ -1,12 +1,4 @@
 {
-  "1018": {
-    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
-    "store": "TRENDYOL",
-    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
-    "discount": 20,
-    "coupon": ""
-  },
   "1017": {
     "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
     "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
@@ -15,28 +7,60 @@
     "discount": 20,
     "coupon": ""
   },
-  "1002": {
-    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
+  "1019": {
+    "target": "https://www.boyner.com.tr/test-p-1?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.boyner.com.tr/test-p-1",
+    "store": "BOYNER",
+    "title": "Test Boyner",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1032": {
+    "target": "https://www.n11.com/urun/kurukahveci-mehmet-efendi-turk-kahvesi-25-x-100-g-504826?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/kurukahveci-mehmet-efendi-turk-kahvesi-25-x-100-g-504826",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1031": {
+    "target": "https://www.n11.com/urun/vichy-dercos-anti-dandruff-normal-ve-yagli-saclar-icin-kepege-karsi-etkili-bakim-sampuani-390-ml-104159-1-11-148388685?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/vichy-dercos-anti-dandruff-normal-ve-yagli-saclar-icin-kepege-karsi-etkili-bakim-sampuani-390-ml-104159-1-11-148388685",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1030": {
+    "target": "https://www.hepsiburada.com/haustier-cb001-akilli-otomatik-kedi-tuvaleti-app-ile-uzaktan-kontrol-75lt-hazne-7lt-cop-haznesi-agirlik-sensorlu-bej-p-HBCV0000TBHUFF?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/haustier-cb001-akilli-otomatik-kedi-tuvaleti-app-ile-uzaktan-kontrol-75lt-hazne-7lt-cop-haznesi-agirlik-sensorlu-bej-p-HBCV0000TBHUFF",
+    "store": "HEPSIBURADA",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1029": {
+    "target": "https://sl.n11.com/n/vCWi6rZ?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://sl.n11.com/n/vCWi6rZ",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1028": {
+    "target": "https://www.trendyol.com/msi/mag-255f-x24-24-5-240hz-0-5ms-full-hd-adaptive-sync-rapid-ips-gaming-monitor-p-1140579912?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/msi/mag-255f-x24-24-5-240hz-0-5ms-full-hd-adaptive-sync-rapid-ips-gaming-monitor-p-1140579912",
+    "store": "TRENDYOL",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1027": {
+    "target": "https://www.teknosa.com/sony-playstation-5-disc-drive-p-125085909?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/sony-playstation-5-disc-drive-p-125085909",
     "store": "TEKNOSA",
-    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "discount": 23,
-    "coupon": ""
-  },
-  "1016": {
-    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
-    "store": "TRENDYOL",
-    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1015": {
-    "target": "https://www.trendyol.com/inno3d/nvidia-geforce-rtx5080-x3-n50803-16d7-176068n-16-gb-gddr7-256-bit-ekran-karti-p-896321626?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/inno3d/nvidia-geforce-rtx5080-x3-n50803-16d7-176068n-16-gb-gddr7-256-bit-ekran-karti-p-896321626",
-    "store": "TRENDYOL",
-    "title": "Inno3D RTX 5080 X3 N50803-16D7-176068N 256 Bit GDDR7 16 GB Ekran Kartı",
-    "discount": 33,
+    "title": "",
+    "discount": 0,
     "coupon": ""
   },
   "1014": {
@@ -47,12 +71,52 @@
     "discount": 25,
     "coupon": ""
   },
+  "1026": {
+    "target": "https://www.amazon.com.tr/dp/B07RZRBXSP?tag=netfirsattr-21&ascsubtag=__SRC___1026",
+    "raw": "https://www.amazon.com.tr/dp/B07RZRBXSP",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1025": {
+    "target": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342",
+    "store": "TRENDYOL",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1024": {
+    "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
+    "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1010": {
+    "target": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641",
+    "store": "TRENDYOL",
+    "title": "PHELSİUM Dökülme Karşıtı ve Geç Uzayan Saçlar için Yağlanma Karşıtı Onarıcı ve Besleyici Kemik İliği Bakım Şampuanı 500 ",
+    "discount": 20,
+    "coupon": ""
+  },
   "1013": {
     "target": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.trendyol.com/embeauty/9-aktifli-sac-dokulmesine-karsi-hizli-sac-uzatan-onarici-dolgunlastirici-besleyici-sampuan-400-ml-p-776827526",
     "store": "TRENDYOL",
     "title": "Embeauty 9 Aktifli Saç Dökülmesine Karşı Hızlı Saç Uzatan & Onarıcı Dolgunlaştırıcı Besleyici Şampuan 400 ML",
     "discount": 20,
+    "coupon": ""
+  },
+  "1023": {
+    "target": "https://www.amazon.com.tr/dp/B0DVTCWTDW?tag=netfirsattr-21&ascsubtag=__SRC___1023",
+    "raw": "https://www.amazon.com.tr/dp/B0DVTCWTDW",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
     "coupon": ""
   },
   "1012": {
@@ -63,19 +127,27 @@
     "discount": 20,
     "coupon": ""
   },
-  "1011": {
-    "target": "https://www.hepsiburada.com/tefal-fresh-express-max-5-koni-baslikli-150-watt-dograyici-p-MTGRSEB859362?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tefal-fresh-express-max-5-koni-baslikli-150-watt-dograyici-p-MTGRSEB859362",
-    "store": "HEPSIBURADA",
-    "title": "Tefal Fresh Express Max Çok İşlevli 200 W Doğrayıcı",
-    "discount": 22,
+  "1018": {
+    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
+    "store": "TRENDYOL",
+    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
+    "discount": 20,
     "coupon": ""
   },
-  "1010": {
-    "target": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641",
-    "store": "TRENDYOL",
-    "title": "PHELSİUM Dökülme Karşıtı ve Geç Uzayan Saçlar için Yağlanma Karşıtı Onarıcı ve Besleyici Kemik İliği Bakım Şampuanı 500 ",
+  "1022": {
+    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
+    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
+    "store": "AMAZON",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1004": {
+    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
+    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
+    "store": "AMAZON",
+    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
     "discount": 20,
     "coupon": ""
   },
@@ -87,12 +159,12 @@
     "discount": 15,
     "coupon": ""
   },
-  "1008": {
-    "target": "https://www.hepsiburada.com/philips-7500-serisi-buharli-utu-3200w-55-g-dk-surekli-buhar-steamglide-elite-260-g-sok-buhar-mavi-altin-rengi-dst7510-80-p-HBCV00003MWUIQ?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/philips-7500-serisi-buharli-utu-3200w-55-g-dk-surekli-buhar-steamglide-elite-260-g-sok-buhar-mavi-altin-rengi-dst7510-80-p-HBCV00003MWUIQ",
-    "store": "HEPSIBURADA",
-    "title": "Philips Azur DST7510/80 7500 Serisi 3200 W Buharlı Ütü",
-    "discount": 14,
+  "1001": {
+    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
+    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
+    "store": "AMAZON",
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+    "discount": 32,
     "coupon": ""
   },
   "1007": {
@@ -101,6 +173,62 @@
     "store": "TRENDYOL",
     "title": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
     "discount": 20,
+    "coupon": ""
+  },
+  "1016": {
+    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+    "store": "TRENDYOL",
+    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1021": {
+    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
+    "store": "TRENDYOL",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1020": {
+    "target": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
+    "store": "TRENDYOL",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1002": {
+    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
+    "store": "TEKNOSA",
+    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1015": {
+    "target": "https://www.trendyol.com/inno3d/nvidia-geforce-rtx5080-x3-n50803-16d7-176068n-16-gb-gddr7-256-bit-ekran-karti-p-896321626?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/inno3d/nvidia-geforce-rtx5080-x3-n50803-16d7-176068n-16-gb-gddr7-256-bit-ekran-karti-p-896321626",
+    "store": "TRENDYOL",
+    "title": "Inno3D RTX 5080 X3 N50803-16D7-176068N 256 Bit GDDR7 16 GB Ekran Kartı",
+    "discount": 33,
+    "coupon": ""
+  },
+  "1011": {
+    "target": "https://www.hepsiburada.com/tefal-fresh-express-max-5-koni-baslikli-150-watt-dograyici-p-MTGRSEB859362?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tefal-fresh-express-max-5-koni-baslikli-150-watt-dograyici-p-MTGRSEB859362",
+    "store": "HEPSIBURADA",
+    "title": "Tefal Fresh Express Max Çok İşlevli 200 W Doğrayıcı",
+    "discount": 22,
+    "coupon": ""
+  },
+  "1008": {
+    "target": "https://www.hepsiburada.com/philips-7500-serisi-buharli-utu-3200w-55-g-dk-surekli-buhar-steamglide-elite-260-g-sok-buhar-mavi-altin-rengi-dst7510-80-p-HBCV00003MWUIQ?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/philips-7500-serisi-buharli-utu-3200w-55-g-dk-surekli-buhar-steamglide-elite-260-g-sok-buhar-mavi-altin-rengi-dst7510-80-p-HBCV00003MWUIQ",
+    "store": "HEPSIBURADA",
+    "title": "Philips Azur DST7510/80 7500 Serisi 3200 W Buharlı Ütü",
+    "discount": 14,
     "coupon": ""
   },
   "1006": {
@@ -119,28 +247,12 @@
     "discount": 44,
     "coupon": ""
   },
-  "1004": {
-    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
-    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
-    "store": "AMAZON",
-    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
-    "discount": 20,
-    "coupon": ""
-  },
   "1003": {
     "target": "https://www.n11.com/urun/bebevo-vm903-bebek-monitoru-386075?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/bebevo-vm903-bebek-monitoru-386075",
     "store": "N11",
     "title": "Bebevo VM903 Bebek Monitörü",
     "discount": 38,
-    "coupon": ""
-  },
-  "1001": {
-    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
-    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "store": "AMAZON",
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "discount": 32,
     "coupon": ""
   }
 }
