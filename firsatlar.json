@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "1703183780",
+    "baslik": "iFFALCON 50U65A Pro 4K Ultra HD 50\" 127 Ekran Uydu Alıcılı Google Smart QLED TV",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 20994.0,
+    "eski_fiyat": 0.0,
+    "indirim": 16,
+    "url": "https://www.n11.com/urun/iffalcon-50u65a-pro-50-akilli-tv-4k-qled-renkli-quantum-crystal-153659178",
+    "img_url": "https://cdn.akakce.com/x/iffalcon/iffalcon-50u65a-pro-4k-ultra-hd-50-127-ekran-uydu-alicili-google-smart-qled-tv.jpg",
+    "son_ts": 1796934004.0361316,
+    "kod": "1069",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "475894127",
+    "baslik": "Philips S5887/10 Islak-Kuru Tıraş Makinesi",
+    "magaza": "MEDIAMARKT",
+    "kategori": "diger",
+    "fiyat": 3999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.mediamarkt.com.tr/tr/product/_philips-5000-serisi-tiras-makinesi-s588710sinekkaydi-tirasskin-iq-teknolojisiislak-ve-kuru-kullanimhassas-duzeltici-1228613.html",
+    "img_url": "https://cdn.akakce.com/x/philips/philips-s5887-10-islak-kuru.jpg",
+    "son_ts": 1796933996.7801502,
+    "kod": "1068",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "1496322",
+    "baslik": "Bioxcin Forte 3x300 ml Saç Dökülmesine Karşı Şampuan",
+    "magaza": "HEPSİBURADA",
+    "kategori": "market_sarf",
+    "fiyat": 415.9,
+    "eski_fiyat": 0.0,
+    "indirim": 17,
+    "url": "https://www.hepsiburada.com/bioxcin-forte-sampuan-tum-sac-tipleri-icin-3x300ml-yogun-dokulme-sampuani-avantajli-paket-p-HBV00000OW3D2",
+    "img_url": "https://cdn.akakce.com/x/bioxcin/bioxcin-forte-300-ml-3-al-2-ode.jpg",
+    "son_ts": 1796933990.2310772,
+    "kod": "1067",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "amz_B0002E4Z8M",
     "baslik": "Shure SM7B Dinamik Stüdyo Vokal Mikrofonu, 50Hz - 20 kHz",
     "magaza": "AMAZON",
