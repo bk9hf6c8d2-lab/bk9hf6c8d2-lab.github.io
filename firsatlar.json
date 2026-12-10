@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "amz_B0CKLKFJGQ",
+    "baslik": "Delonghi Magnifica Plus Otomatik Kahve Makinesi, 18 İçecek, ECAM322.70.SB | LatteCrema Hot Teknolojisi, Ekstra Shot Espr",
+    "magaza": "AMAZON",
+    "kategori": "mutfak_kahve",
+    "fiyat": 29999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
+    "img_url": "https://m.media-amazon.com/images/I/71UckHQvRRL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796913324.6652915,
+    "kod": "1024",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
+    "urun_id": "tg_3ba433ca5f31",
+    "baslik": "DeFacto Kadın Pelüş Kulaklık",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 79.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://app.hb.biz/lFDTXMuh4xFG",
+    "img_url": "https://cdn4.telesco.pe/file/gMOTUYRnHIafRWWRAyDhE3ieX68fDOpf9WLVI6cDBfSO-nZxl6QtMh2GvUFlNa_xg3GTMsLsIbvyOXCCWiVE9GRF9JxP26_N745g5NDJuQBPLgJGel8JxRA__SCLdBoRPm--cxaqDZmMfWKJkrlVbAKjPanHagmY8XRIDulEGv7fedoDmeFjtLNNXmUp9k7RgRzC3GA5_tpXY0DEWu-K4nUMJcu84CRUrArhaS5bR--R40Uro0zAhrtraoYKQ0Lw8benvmBn2bclR5KHqLsVd0FQGfNL6n0kD2JjZ3s3PRdHacguA0DPfO8yD4NM7OfZ8-Wjlxmc1qQlzn5pmwrtPQ.jpg",
+    "son_ts": 1796913318.0896914,
+    "kod": "1054",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "1228331752",
+    "baslik": "Honor Earbuds 4 TWS ANC Kulak İçi Bluetooth Kulaklık",
+    "magaza": "HEPSİBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 1999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 13,
+    "url": "https://www.hepsiburada.com/honor-earbuds-4-anc-kulak-ici-bluetooth-kulaklik-beyaz-p-HBCV0000R7AL4M",
+    "img_url": "https://cdn.akakce.com/x/honor/honor-earbuds-4-tws-anc-kulak-ici.jpg",
+    "son_ts": 1796913311.530575,
+    "kod": "1053",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "398445444",
     "baslik": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
     "magaza": "N11",

@@ -1,4 +1,28 @@
 {
+  "1024": {
+    "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
+    "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
+    "store": "AMAZON",
+    "title": "Delonghi Magnifica Plus Otomatik Kahve Makinesi, 18 İçecek, ECAM322.70.SB | LatteCrema Hot Teknolojisi, Ekstra Shot Espr",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1054": {
+    "target": "https://app.hb.biz/lFDTXMuh4xFG?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://app.hb.biz/lFDTXMuh4xFG",
+    "store": "HEPSIBURADA",
+    "title": "DeFacto Kadın Pelüş Kulaklık",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1053": {
+    "target": "https://www.hepsiburada.com/honor-earbuds-4-anc-kulak-ici-bluetooth-kulaklik-beyaz-p-HBCV0000R7AL4M?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/honor-earbuds-4-anc-kulak-ici-bluetooth-kulaklik-beyaz-p-HBCV0000R7AL4M",
+    "store": "HEPSIBURADA",
+    "title": "Honor Earbuds 4 TWS ANC Kulak İçi Bluetooth Kulaklık",
+    "discount": 13,
+    "coupon": ""
+  },
   "1048": {
     "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
@@ -29,14 +53,6 @@
     "store": "TRENDYOL",
     "title": "İnowia YUZA-Eyeliner Stamp-Siyah-Çift Taraflı Suya dayanıklı",
     "discount": 20,
-    "coupon": ""
-  },
-  "1024": {
-    "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
-    "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
-    "store": "AMAZON",
-    "title": "",
-    "discount": 0,
     "coupon": ""
   },
   "1010": {
