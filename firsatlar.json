@@ -1,5 +1,18 @@
 [
   {
+    "urun_id": "398445444",
+    "baslik": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 1780.0,
+    "eski_fiyat": 0.0,
+    "indirim": 34,
+    "url": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
+    "img_url": "https://cdn.akakce.com/taris/taris-naturel-kuzey-ege-sizma-5-lt-x.jpg",
+    "son_ts": 1796889867.6356695,
+    "kod": "1048"
+  },
+  {
     "urun_id": "amz_B07NZCS7T5",
     "baslik": "CAMPER Erkek Chasis Sport Deri Bilekli Bot, Siyah, 41",
     "magaza": "AMAZON",
@@ -375,18 +388,5 @@
     "img_url": "https://cdn.dsmcdn.com/ty1959/prod/QC_ENRICHMENT/20260921/01/3da63a26-8ed0-3895-a6d4-e70848c0eab0/1_org_zoom.jpg",
     "son_ts": 1796850303.039191,
     "kod": "1010"
-  },
-  {
-    "urun_id": "dh_154007004",
-    "baslik": "Ücretsiz yağ değişimi (Shell istasyonlar)",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 2250.0,
-    "eski_fiyat": 0.0,
-    "indirim": 15,
-    "url": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
-    "img_url": "https://cdn.dsmcdn.com/ty1768/prod/QC_PREP/20251009/15/0d2bf34b-130c-32e4-aad7-ac1f9d0bd1cb/1_org_zoom.jpg",
-    "son_ts": 1796848497.6909215,
-    "kod": "1009"
   }
 ]

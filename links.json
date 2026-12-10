@@ -1,4 +1,20 @@
 {
+  "1048": {
+    "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
+    "store": "N11",
+    "title": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
+    "discount": 34,
+    "coupon": ""
+  },
+  "1017": {
+    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
+    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
+    "store": "AMAZON",
+    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
+    "discount": 20,
+    "coupon": ""
+  },
   "1047": {
     "target": "https://www.amazon.com.tr/dp/B07NZCS7T5?tag=netfirsattr-21&ascsubtag=__SRC___1047",
     "raw": "https://www.amazon.com.tr/dp/B07NZCS7T5",
@@ -148,14 +164,6 @@
     "raw": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
     "store": "HEPSIBURADA",
     "title": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1017": {
-    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
-    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
-    "store": "AMAZON",
-    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
     "discount": 20,
     "coupon": ""
   },
