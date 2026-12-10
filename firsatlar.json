@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "tg_4a54dde32121",
+    "baslik": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz Yapışmaz Çeyiz Paketi (20/22/26/26 cm)",
+    "magaza": "AMAZON",
+    "kategori": "mutfak_kahve",
+    "fiyat": 1999.95,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0GR7QW1G9",
+    "img_url": "https://cdn4.telesco.pe/file/P8-AMxIAxCLsT568kVp0UGmtiYgwFlap_3u7wXz9S9rTNtLOAfYWB_neRWaA1fVkOqEpLSxrjg5k8Pa_hawwVIBV7nOePdYCmGVievsphUbttKitFuwbhHrkWCG9ZtHBdNp_LnyUYVu5nKYIdiFXpNW81Tcpn2_oe7bznJLg9rxxUUjXsycTfyrav4JIcNufTuKQyai7JSqjVm7J5G79ZqChvwZqJxokzGBSQL-CYQxy-qLwsLmxhtFaaMHTWx-aQ6iNX8EYxGFy1q9kylVHcub4EekL6ClQjuZ12wc_XyKi4G46O9MfBzITHBtSXPq9eoTIgy1UK-3wXU7hzHMK_A.jpg",
+    "son_ts": 1796938626.8382657,
+    "kod": "1073",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
     "urun_id": "amz_B0F8W9GJS8",
     "baslik": "ASUS ROG Strix XG32UCG 32 İnç 4K 160Hz USB-C Gaming Monitör | Dual Mode FHD 320Hz, Fast IPS, ELMB Sync, Tripod Yuvası, 0",
     "magaza": "AMAZON",
@@ -824,19 +838,5 @@
     "son_ts": 1796848481.094301,
     "kod": "1006",
     "kategori_ad": "Market & Sarf"
-  },
-  {
-    "urun_id": "100743809",
-    "baslik": "Bebevo VM903 Bebek Monitörü",
-    "magaza": "PAZARAMA",
-    "kategori": "teknoloji",
-    "fiyat": 3839.0,
-    "eski_fiyat": 0.0,
-    "indirim": 44,
-    "url": "https://www.pazarama.com/bebevo-vm903-bebek-monitoru-beyaz-p-8680998059925",
-    "img_url": "https://cdn.akakce.com/bebevo/bebevo-vm903-bebek-monitoru-x.jpg",
-    "son_ts": 1796848477.1553397,
-    "kod": "1005",
-    "kategori_ad": "Teknoloji"
   }
 ]
