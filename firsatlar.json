@@ -1,5 +1,44 @@
 [
   {
+    "urun_id": "amz_B08R7V4K1Z",
+    "baslik": "CAMPER Ayakkabı K100752-002 Pelotas XLF Erkek Kahverengi 43 EU",
+    "magaza": "AMAZON",
+    "kategori": "mutfak_kahve",
+    "fiyat": 6315.84,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B08R7V4K1Z",
+    "img_url": "https://m.media-amazon.com/images/I/710wUosm83L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796873637.3013318,
+    "kod": "1039"
+  },
+  {
+    "urun_id": "793185903",
+    "baslik": "Apple EarPods MYQY3TU/A Type-C Kablolu Kulak İçi Kulaklık",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 574.0,
+    "eski_fiyat": 0.0,
+    "indirim": 18,
+    "url": "https://www.n11.com/urun/earpods-myqy3tua-usb-c-kulaklik-86374300",
+    "img_url": "https://cdn.akakce.com/x/apple/apple-earpods-myqy3tu-a-type-c-kulak-ici.jpg",
+    "son_ts": 1796873633.6705015,
+    "kod": "1038"
+  },
+  {
+    "urun_id": "amz_B0G4HH2MGF",
+    "baslik": "Minesk G150 Turbo Jet Fan Hava Üfleyici - 【Turbo Modda 150 Gram Hava Basıncı】- Çok Amaçlı Kullanım (Klavye, Ev, Araba Te",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 1764.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0G4HH2MGF",
+    "img_url": "https://m.media-amazon.com/images/I/71Nd5rkJ5-L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796873629.022725,
+    "kod": "1037"
+  },
+  {
     "urun_id": "1727618610",
     "baslik": "Rampage KL-R32 Ashina Kumaş Oyuncu Koltuğu",
     "magaza": "IDEFIX",
