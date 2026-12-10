@@ -1,5 +1,31 @@
 [
   {
+    "urun_id": "ty_84a2cf001471",
+    "baslik": "Apple iPhone 18 Pro 256GB Burgundy",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 132041.23,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
+    "img_url": "https://cdn.dsmcdn.com/ty2003/prod/QC_ENRICHMENT/20261101/12/2f93aff4-6cfd-340c-8694-386ddc0b9316/1_org_zoom.jpg",
+    "son_ts": 1796875444.534524,
+    "kod": "1021"
+  },
+  {
+    "urun_id": "amz_B0F4QN67XW",
+    "baslik": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
+    "magaza": "AMAZON",
+    "kategori": "diger",
+    "fiyat": 3895.43,
+    "eski_fiyat": 0.0,
+    "indirim": 41,
+    "url": "https://www.amazon.com.tr/dp/B0F4QN67XW",
+    "img_url": "https://m.media-amazon.com/images/I/71c-nVmIl3L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796875440.7820888,
+    "kod": "1022"
+  },
+  {
     "urun_id": "amz_B08R7V4K1Z",
     "baslik": "CAMPER Ayakkabı K100752-002 Pelotas XLF Erkek Kahverengi 43 EU",
     "magaza": "AMAZON",

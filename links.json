@@ -1,4 +1,20 @@
 {
+  "1021": {
+    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
+    "store": "TRENDYOL",
+    "title": "Apple iPhone 18 Pro 256GB Burgundy",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1022": {
+    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
+    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
+    "store": "AMAZON",
+    "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
+    "discount": 41,
+    "coupon": ""
+  },
   "1039": {
     "target": "https://www.amazon.com.tr/dp/B08R7V4K1Z?tag=netfirsattr-21&ascsubtag=__SRC___1039",
     "raw": "https://www.amazon.com.tr/dp/B08R7V4K1Z",
@@ -199,14 +215,6 @@
     "discount": 20,
     "coupon": ""
   },
-  "1022": {
-    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
-    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
-    "store": "AMAZON",
-    "title": "",
-    "discount": 0,
-    "coupon": ""
-  },
   "1004": {
     "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
     "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
@@ -245,14 +253,6 @@
     "store": "TRENDYOL",
     "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
     "discount": 20,
-    "coupon": ""
-  },
-  "1021": {
-    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
-    "store": "TRENDYOL",
-    "title": "",
-    "discount": 0,
     "coupon": ""
   },
   "1002": {
