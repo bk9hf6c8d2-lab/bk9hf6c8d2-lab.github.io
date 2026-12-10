@@ -1,5 +1,44 @@
 [
   {
+    "urun_id": "amz_B0H5RB4X28",
+    "baslik": "MERRELL AGILITY TRAIL WP Kadın Outdoor Ayakkabı TALUS 38 EU",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 4499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 17,
+    "url": "https://www.amazon.com.tr/dp/B0H5RB4X28",
+    "img_url": "https://m.media-amazon.com/images/I/51SKR9CIvaL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796877242.4218662,
+    "kod": "1042"
+  },
+  {
+    "urun_id": "amz_B0FN4MM318",
+    "baslik": "Camper Erkek Karst 2 Ayakkabı Beyaz 41 EU",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 5698.52,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0FN4MM318",
+    "img_url": "https://m.media-amazon.com/images/I/71QWBllnFDL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796877238.8504248,
+    "kod": "1041"
+  },
+  {
+    "urun_id": "amz_B005B7HW12",
+    "baslik": "Camper Erkek Roku Ayakkabı Çok Renkli 40 EU",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 5849.35,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B005B7HW12",
+    "img_url": "https://m.media-amazon.com/images/I/51FfXXRC4NL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796877234.983318,
+    "kod": "1040"
+  },
+  {
     "urun_id": "517445233",
     "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
     "magaza": "TEKNOSA",

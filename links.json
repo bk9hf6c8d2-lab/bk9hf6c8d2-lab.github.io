@@ -1,4 +1,28 @@
 {
+  "1042": {
+    "target": "https://www.amazon.com.tr/dp/B0H5RB4X28?tag=netfirsattr-21&ascsubtag=__SRC___1042",
+    "raw": "https://www.amazon.com.tr/dp/B0H5RB4X28",
+    "store": "AMAZON",
+    "title": "MERRELL AGILITY TRAIL WP Kadın Outdoor Ayakkabı TALUS 38 EU",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1041": {
+    "target": "https://www.amazon.com.tr/dp/B0FN4MM318?tag=netfirsattr-21&ascsubtag=__SRC___1041",
+    "raw": "https://www.amazon.com.tr/dp/B0FN4MM318",
+    "store": "AMAZON",
+    "title": "Camper Erkek Karst 2 Ayakkabı Beyaz 41 EU",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1040": {
+    "target": "https://www.amazon.com.tr/dp/B005B7HW12?tag=netfirsattr-21&ascsubtag=__SRC___1040",
+    "raw": "https://www.amazon.com.tr/dp/B005B7HW12",
+    "store": "AMAZON",
+    "title": "Camper Erkek Roku Ayakkabı Çok Renkli 40 EU",
+    "discount": 20,
+    "coupon": ""
+  },
   "1036": {
     "target": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
