@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "amz_B09TTZXWFB",
+    "baslik": "Klasse Pro - 10 Farklı Model Dikişli Kenar 90x40 cm Oyuncu Gaming Mouse Pad (Oki Nami Ura, 90x40 cm)",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 399.9,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B09TTZXWFB",
+    "img_url": "https://m.media-amazon.com/images/I/81Osj2DTbdL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796914221.5146532,
+    "kod": "1058",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "1018567979",
+    "baslik": "Kiwi KAD 6820 Nem Alma Cihazı",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 22,
+    "url": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663",
+    "img_url": "https://cdn.akakce.com/x/kiwi/kiwi-kad-6820.jpg",
+    "son_ts": 1796914215.7450874,
+    "kod": "1057",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "amz_B0DJNS51QQ",
+    "baslik": "Camper Erkek Drift Trail Ayakkabı Siyah 46 EU",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 7123.43,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0DJNS51QQ",
+    "img_url": "https://m.media-amazon.com/images/I/71beDAbOFcL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796914209.6886232,
+    "kod": "1056",
+    "kategori_ad": "Moda & Outdoor"
+  },
+  {
     "urun_id": "amz_B09QCZB2YC",
     "baslik": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
     "magaza": "AMAZON",
