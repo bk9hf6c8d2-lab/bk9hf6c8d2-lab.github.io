@@ -1,5 +1,18 @@
 [
   {
+    "urun_id": "1727618610",
+    "baslik": "Rampage KL-R32 Ashina Kumaş Oyuncu Koltuğu",
+    "magaza": "IDEFIX",
+    "kategori": "teknoloji",
+    "fiyat": 7801.17,
+    "eski_fiyat": 0.0,
+    "indirim": 21,
+    "url": "https://www.idefix.com/rampage-kl-r32-ashina-ust-seviye-terletmez-kumas-metal-ayak-mavi-gaming-oyuncu-koltugu-p-30091531",
+    "img_url": "https://cdn.akakce.com/x/rampage/rampage-kl-r32-ashina-kumas.jpg",
+    "son_ts": 1796870909.616989,
+    "kod": "1034"
+  },
+  {
     "urun_id": "517445233",
     "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
     "magaza": "TEKNOSA",
@@ -50,19 +63,6 @@
     "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app134056176801991801.png",
     "son_ts": 1796866566.696618,
     "kod": "1033"
-  },
-  {
-    "urun_id": "1727618610",
-    "baslik": "Rampage KL-R32 Ashina Kumaş Oyuncu Koltuğu",
-    "magaza": "IDEFIX",
-    "kategori": "teknoloji",
-    "fiyat": 7801.17,
-    "eski_fiyat": 0.0,
-    "indirim": 21,
-    "url": "https://www.idefix.com/rampage-kl-r32-ashina-ust-seviye-terletmez-kumas-metal-ayak-mavi-gaming-oyuncu-koltugu-p-30091531",
-    "img_url": "https://cdn.akakce.com/x/rampage/rampage-kl-r32-ashina-kumas.jpg",
-    "son_ts": 1796866428.1661777,
-    "kod": "1034"
   },
   {
     "urun_id": "ty_22b31ccabf5d",
