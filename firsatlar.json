@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "amz_B0F8W9GJS8",
+    "baslik": "ASUS ROG Strix XG32UCG 32 İnç 4K 160Hz USB-C Gaming Monitör | Dual Mode FHD 320Hz, Fast IPS, ELMB Sync, Tripod Yuvası, 0",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 35999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 30,
+    "url": "https://www.amazon.com.tr/dp/B0F8W9GJS8",
+    "img_url": "https://m.media-amazon.com/images/I/81+Cp-ElzdL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796935784.1801145,
+    "kod": "1072",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "amz_B0GPQC5JYS",
+    "baslik": "Hawk Gaming Chair Fab E2 Siyah Mavi Kumaş Oyuncu Koltuğu",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 7999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0GPQC5JYS",
+    "img_url": "https://m.media-amazon.com/images/I/71wkzxvFgPL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796935777.2662833,
+    "kod": "1071",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "tg_14b20f0a447a",
+    "baslik": "Aula Win68 He Manyetik Klavye Rapid Trigger Graywood Swtich 8000Hz RGB TKL Hot Swap Oyuncu Klavyesi Siyah",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 1549.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0FKTNLMJ9",
+    "img_url": "https://cdn4.telesco.pe/file/c5HAC9bf8uf0PIoz4kq7VBor-4FhG3nEJTuRNXq-fbqO8LB07ThvWJ8dlNdo4M4Ruv-IdUxrTsvvD6bgmoGD1KUPZ758E6F5-GranDDWLIn9gFisYRacnY45UMQ5Xx54VCu8vRReDnBArRwWmvmU7qTgyX8j5GbxTP2lotcO29fRBxx0jVVyofw4F9E_uv5UKPZkz1aLOfzQDjqg7eqGfyeHmRcpCE5A3ynvDc8Xd1RGrEV-FD1-n_ysUl91feZKegomgoIps0ZPAJeufOAJEah1ZxcWxhiuFYFDe3BZEg_7DZpEH5UH2Hy-sCv7RAjC24U5x-_ItNUU0jRR2FOKIg.jpg",
+    "son_ts": 1796935770.7477865,
+    "kod": "1070",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "1703183780",
     "baslik": "iFFALCON 50U65A Pro 4K Ultra HD 50\" 127 Ekran Uydu Alıcılı Google Smart QLED TV",
     "magaza": "N11",
@@ -796,33 +838,5 @@
     "son_ts": 1796848477.1553397,
     "kod": "1005",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0DFHKSLLP",
-    "baslik": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 399.9,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "img_url": "https://m.media-amazon.com/images/I/71K+YpFkvpL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796821442.575266,
-    "kod": "1001",
-    "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "amz_B0DSWJ6CWT",
-    "baslik": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 2571.34,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
-    "img_url": "https://m.media-amazon.com/images/I/71QQdf6KDcL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796794420.3945787,
-    "kod": "1004",
-    "kategori_ad": "Moda & Outdoor"
   }
 ]
