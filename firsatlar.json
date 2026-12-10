@@ -1,5 +1,44 @@
 [
   {
+    "urun_id": "ty_a54e3f58df8f",
+    "baslik": "İnowia YUZA-Eyeliner Stamp-Siyah-Çift Taraflı Suya dayanıklı",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 540.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/inowia/yuza-eyeliner-stamp-siyah-cift-tarafli-suya-dayanikli-p-1123206342",
+    "img_url": "https://cdn.dsmcdn.com/ty1843/prod/QC_PREP/20260324/19/3469d8ad-c50b-3c5f-b868-604ab53a559c/1_org_zoom.jpg",
+    "son_ts": 1796879047.8825996,
+    "kod": "1025"
+  },
+  {
+    "urun_id": "ty_0976d92bc684",
+    "baslik": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 449.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
+    "img_url": "https://cdn.dsmcdn.com/ty2014/prod/QC_ENRICHMENT/20261110/14/09249fe1-f3b2-32ed-b76a-da3e2036419c/1_org_zoom.jpg",
+    "son_ts": 1796879042.4137871,
+    "kod": "1044"
+  },
+  {
+    "urun_id": "ty_d8950ca2be2c",
+    "baslik": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 449.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
+    "img_url": "https://cdn.dsmcdn.com/ty2006/prod/QC_ENRICHMENT/20261104/02/06142c39-55b8-36e2-8e2d-493493cb4758/1_org_zoom.jpg",
+    "son_ts": 1796879036.714236,
+    "kod": "1043"
+  },
+  {
     "urun_id": "amz_B0H5RB4X28",
     "baslik": "MERRELL AGILITY TRAIL WP Kadın Outdoor Ayakkabı TALUS 38 EU",
     "magaza": "AMAZON",
@@ -349,44 +388,5 @@
     "img_url": "https://cdn.akakce.com/x/haustier/haustier-cb001-akilli-otomatik.jpg",
     "son_ts": 1796848481.094301,
     "kod": "1006"
-  },
-  {
-    "urun_id": "100743809",
-    "baslik": "Bebevo VM903 Bebek Monitörü",
-    "magaza": "PAZARAMA",
-    "kategori": "teknoloji",
-    "fiyat": 3839.0,
-    "eski_fiyat": 0.0,
-    "indirim": 44,
-    "url": "https://www.pazarama.com/bebevo-vm903-bebek-monitoru-beyaz-p-8680998059925",
-    "img_url": "https://cdn.akakce.com/bebevo/bebevo-vm903-bebek-monitoru-x.jpg",
-    "son_ts": 1796848477.1553397,
-    "kod": "1005"
-  },
-  {
-    "urun_id": "amz_B0DFHKSLLP",
-    "baslik": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 399.9,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "img_url": "https://m.media-amazon.com/images/I/71K+YpFkvpL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796821442.575266,
-    "kod": "1001"
-  },
-  {
-    "urun_id": "amz_B0DSWJ6CWT",
-    "baslik": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 2571.34,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
-    "img_url": "https://m.media-amazon.com/images/I/71QQdf6KDcL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796794420.3945787,
-    "kod": "1004"
   }
 ]
