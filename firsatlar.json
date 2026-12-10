@@ -1,5 +1,18 @@
 [
   {
+    "urun_id": "ty_0976d92bc684",
+    "baslik": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "magaza": "TRENDYOL",
+    "kategori": "diger",
+    "fiyat": 449.0,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
+    "img_url": "https://cdn.dsmcdn.com/ty2014/prod/QC_ENRICHMENT/20261110/14/09249fe1-f3b2-32ed-b76a-da3e2036419c/1_org_zoom.jpg",
+    "son_ts": 1796893607.779974,
+    "kod": "1044"
+  },
+  {
     "urun_id": "amz_B0GPD7Y2XT",
     "baslik": "Men Perfect Schwarzkopf Men Perfect Saç Boyası 70- Koyu Kahve-Kolay Ve Hızlı Beyaz Kapama - 3 Adet",
     "magaza": "AMAZON",
@@ -102,19 +115,6 @@
     "img_url": "https://cdn.dsmcdn.com/ty1843/prod/QC_PREP/20260324/19/3469d8ad-c50b-3c5f-b868-604ab53a559c/1_org_zoom.jpg",
     "son_ts": 1796879047.8825996,
     "kod": "1025"
-  },
-  {
-    "urun_id": "ty_0976d92bc684",
-    "baslik": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 449.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
-    "img_url": "https://cdn.dsmcdn.com/ty2014/prod/QC_ENRICHMENT/20261110/14/09249fe1-f3b2-32ed-b76a-da3e2036419c/1_org_zoom.jpg",
-    "son_ts": 1796879042.4137871,
-    "kod": "1044"
   },
   {
     "urun_id": "amz_B0H5RB4X28",
