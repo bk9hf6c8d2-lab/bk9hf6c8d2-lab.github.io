@@ -52,12 +52,12 @@
   const dealHref = (d) => d.kod ? `/git/${encodeURIComponent(d.kod)}?src=vitrin` : (d.url || '#');
 
   function initTheme(defTheme) {
-    const saved = localStorage.getItem('netfirsat_theme');
-    document.documentElement.setAttribute('data-theme', saved || defTheme || 'dark');
+    const saved = localStorage.getItem('netfirsat_brand_theme');
+    document.documentElement.setAttribute('data-theme', saved || defTheme || 'light');
     $('theme-btn').addEventListener('click', () => {
       const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('netfirsat_theme', next);
+      localStorage.setItem('netfirsat_brand_theme', next);
     });
   }
 
@@ -76,7 +76,7 @@
 
     const imgHtml = f.img_url && f.img_url.startsWith('http')
       ? `<img src="${esc(f.img_url)}" alt="${esc(f.baslik)}" loading="eager">`
-      : `<div class="noimg">NETFİRSAT.TR</div>`;
+      : `<div class="noimg">NETFIRSAT.TR</div>`;
     const kupon = f.kupon_kodu || f.kampanya_not || '';
 
     box.innerHTML = `
@@ -93,7 +93,7 @@
           </div>
           <h2 class="featured-title">${esc(f.baslik)}</h2>
           <div class="price-row">
-            <span class="price-now" style="font-size:1.55rem">${fmtPrice(f.fiyat)}</span>
+            <span class="price-now" style="font-size:1.95rem">${fmtPrice(f.fiyat)}</span>
             ${Number(f.eski_fiyat) > Number(f.fiyat) ? `<span class="price-old">${fmtPrice(f.eski_fiyat)}</span>` : ''}
           </div>
           ${kupon ? `<button class="coupon-btn" type="button" data-copy="${esc(f.kupon_kodu || kupon)}"><span>🎟️ ${esc(kupon)}</span><span>Kopyala</span></button>` : ''}
@@ -160,7 +160,7 @@
       const id = d.kod || d.urun_id || '';
       const imgHtml = d.img_url && d.img_url.startsWith('http')
         ? `<img src="${esc(d.img_url)}" alt="${esc(d.baslik)}" loading="lazy">`
-        : `<div class="noimg">NETFİRSAT</div>`;
+        : `<div class="noimg">NETFIRSAT</div>`;
       const kupon = d.kupon_kodu || d.kampanya_not || '';
       return `
         <article class="card" ${d.kod ? `id="urun-${esc(d.kod)}"` : ''}>
@@ -196,7 +196,7 @@
     const kupon = d.kupon_kodu || d.kampanya_not || '';
     const imgHtml = d.img_url && d.img_url.startsWith('http')
       ? `<img src="${esc(d.img_url)}" alt="${esc(d.baslik)}">`
-      : `<div class="noimg">NETFİRSAT.TR</div>`;
+      : `<div class="noimg">NETFIRSAT.TR</div>`;
 
     $('modal-body').innerHTML = `
       <div class="featured-thumb" style="margin-bottom:16px">${imgHtml}${Number(d.indirim) > 0 ? `<span class="badge-ind">-%${Number(d.indirim)}</span>` : ''}</div>
@@ -207,7 +207,7 @@
       </div>
       <h2 style="margin:0 0 12px;font-size:1.25rem;line-height:1.35">${esc(d.baslik)}</h2>
       <div class="price-row" style="margin-bottom:14px">
-        <span class="price-now" style="font-size:1.6rem">${fmtPrice(d.fiyat)}</span>
+        <span class="price-now" style="font-size:1.95rem">${fmtPrice(d.fiyat)}</span>
         ${Number(d.eski_fiyat) > Number(d.fiyat) ? `<span class="price-old">${fmtPrice(d.eski_fiyat)}</span>` : ''}
       </div>
       ${kupon ? `<button class="coupon-btn" style="margin-bottom:14px" type="button" data-copy="${esc(d.kupon_kodu || kupon)}"><span>🎟️ ${esc(kupon)}</span><span>Kopyala</span></button>` : ''}
@@ -279,7 +279,7 @@
       if (dRes.ok) st.deals = await dRes.json();
     } catch {}
 
-    initTheme(st.cfg.varsayilan_tema || 'dark');
+    initTheme(st.cfg.varsayilan_tema || 'light');
     bind();
     renderFilters();
     renderGrid();
