@@ -1,5 +1,18 @@
 [
   {
+    "urun_id": "amz_B01KK4W0N0",
+    "baslik": "Dolomite Cinquantaquattro High FG GTX Erkek Bot",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 8209.7,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B01KK4W0N0",
+    "img_url": "https://m.media-amazon.com/images/I/61kIaTpQ4OL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796880837.7647023,
+    "kod": "1045"
+  },
+  {
     "urun_id": "ty_d8950ca2be2c",
     "baslik": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
     "magaza": "TRENDYOL",
@@ -375,18 +388,5 @@
     "img_url": "https://cdn.dsmcdn.com/ty1827/prod/QC_ENRICHMENT/20260219/15/55e3ecd6-c0dd-393b-9c4f-008f7b694643/1_org_zoom.jpg",
     "son_ts": 1796848487.3099258,
     "kod": "1007"
-  },
-  {
-    "urun_id": "908526939",
-    "baslik": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti",
-    "magaza": "HEPSİBURADA",
-    "kategori": "market_sarf",
-    "fiyat": 15990.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.hepsiburada.com/haustier-cb001-akilli-otomatik-kedi-tuvaleti-app-ile-kontrol-75lt-ic-hazne-7lt-cop-haznesi-p-HBCV00007IRHLL",
-    "img_url": "https://cdn.akakce.com/x/haustier/haustier-cb001-akilli-otomatik.jpg",
-    "son_ts": 1796848481.094301,
-    "kod": "1006"
   }
 ]
