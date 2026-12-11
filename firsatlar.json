@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV0000HIMIIX",
+    "baslik": "Lenovo Ideapad Slim 3 Intel Core i5 13420H 16GB 512GB SSD Freedos 15.3\" Taşınabilir Bilgisayar 83K101LETR",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 37474.24,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX",
+    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002013701307.jpg",
+    "son_ts": 1796994219.661177,
+    "kod": "1061",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "amz_B0GPQKFJNT",
     "baslik": "Hawk Gaming Chair Fab E1 Siyah Kumaş Oyuncu Koltuğu",
     "magaza": "AMAZON",
@@ -263,20 +277,6 @@
     "img_url": "https://m.media-amazon.com/images/I/81qHS20pmeL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796925919.7662208,
     "kod": "1062",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000HIMIIX",
-    "baslik": "Lenovo Ideapad Slim 3 Intel Core i5 13420H 16GB 512GB SSD Freedos 15.3\" Taşınabilir Bilgisayar 83K101LETR",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 37598.99,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX",
-    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002013701307.jpg",
-    "son_ts": 1796916019.8685327,
-    "kod": "1061",
     "kategori_ad": "Teknoloji"
   },
   {
