@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBV000018JGZT",
+    "baslik": "HP 653 Black Siyah Kartuş 3YM75AE",
+    "magaza": "HEPSIBURADA",
+    "kategori": "diger",
+    "fiyat": 1035.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT",
+    "img_url": "https://images.hepsiburada.net/banners/s/1/104-104/app2134056183327422158.png",
+    "son_ts": 1796996879.0935805,
+    "kod": "1088",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "hb_HBCV0000Q9O3ZU",
     "baslik": "Acer Aspire Lite AL15 AMD Ryzen 5 7430U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar NX.DJVEY.001",
     "magaza": "HEPSIBURADA",
@@ -824,19 +838,5 @@
     "son_ts": 1796868236.3537638,
     "kod": "1035",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "hb_HBCV00006SQNPK",
-    "baslik": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
-    "magaza": "HEPSIBURADA",
-    "kategori": "ev_yasam",
-    "fiyat": 579.9,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app134056176801991801.png",
-    "son_ts": 1796866566.696618,
-    "kod": "1033",
-    "kategori_ad": "Ev & Yaşam"
   }
 ]
