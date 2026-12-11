@@ -1,4 +1,12 @@
 {
+  "1080": {
+    "target": "https://www.amazon.com.tr/dp/B0GPQKFJNT?tag=netfirsattr-21&ascsubtag=__SRC___1080",
+    "raw": "https://www.amazon.com.tr/dp/B0GPQKFJNT",
+    "store": "AMAZON",
+    "title": "Hawk Gaming Chair Fab E1 Siyah Kumaş Oyuncu Koltuğu",
+    "discount": 20,
+    "coupon": ""
+  },
   "1079": {
     "target": "https://www.amazon.com.tr/dp/B0HKD1THZN?tag=netfirsattr-21&ascsubtag=__SRC___1079",
     "raw": "https://www.amazon.com.tr/dp/B0HKD1THZN",
