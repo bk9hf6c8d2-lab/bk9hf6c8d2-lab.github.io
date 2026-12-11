@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV00007AW2FM",
+    "baslik": "Casper Nirvana A80.1342-BV00X-V-S Intel Core i5 13420H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 49799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM",
+    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
+    "son_ts": 1797002403.941731,
+    "kod": "1085",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "amz_B0C3W8FSQH",
     "baslik": "Eti Nero Kakaolu Bisküvi 110 g x 18 Adet",
     "magaza": "AMAZON",
@@ -123,20 +137,6 @@
     "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
     "son_ts": 1796995129.898588,
     "kod": "1086",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV00007AW2FM",
-    "baslik": "Casper Nirvana A80.1342-BV00X-V-S Intel Core i5 13420H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 49799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
-    "son_ts": 1796995124.620054,
-    "kod": "1085",
     "kategori_ad": "Teknoloji"
   },
   {
