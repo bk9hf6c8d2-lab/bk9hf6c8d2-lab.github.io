@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "amz_B0GPQKFJNT",
+    "baslik": "Hawk Gaming Chair Fab E1 Siyah Kumaş Oyuncu Koltuğu",
+    "magaza": "AMAZON",
+    "kategori": "teknoloji",
+    "fiyat": 7999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.amazon.com.tr/dp/B0GPQKFJNT",
+    "img_url": "https://m.media-amazon.com/images/I/71cc2XXAsAL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796994107.7484403,
+    "kod": "1080",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "amz_B0HKD1THZN",
     "baslik": "HP ProOne 245 G10 D4VB9ET002 Ryzen5 7520U 16GB 512SSD 23.8\" W11P All In One Bilgisayar",
     "magaza": "AMAZON",
@@ -823,20 +837,6 @@
     "img_url": "https://cdn.dsmcdn.com/ty1989/prod/QC_ENRICHMENT/20261026/14/9d6dcde4-38db-3803-b6db-9893ee3be680/1_org_zoom.jpg",
     "son_ts": 1796852143.3292205,
     "kod": "1013",
-    "kategori_ad": "Market & Sarf"
-  },
-  {
-    "urun_id": "ty_3b3727dfd5bd",
-    "baslik": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
-    "magaza": "TRENDYOL",
-    "kategori": "market_sarf",
-    "fiyat": 388.68,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
-    "img_url": "https://cdn.dsmcdn.com/ty2053/prod/QC_ENRICHMENT/20261208/21/7f1a0540-c5ce-3fe3-b885-0a33be9bdff0/1_org_zoom.jpg",
-    "son_ts": 1796852137.1454008,
-    "kod": "1012",
     "kategori_ad": "Market & Sarf"
   }
 ]
