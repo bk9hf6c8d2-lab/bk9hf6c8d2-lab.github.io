@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "amz_B0C3W8FSQH",
+    "baslik": "Eti Nero Kakaolu Bisküvi 110 g x 18 Adet",
+    "magaza": "AMAZON",
+    "kategori": "diger",
+    "fiyat": 394.94,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.amazon.com.tr/dp/B0C3W8FSQH",
+    "img_url": "https://m.media-amazon.com/images/I/61Tptt2R6aL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1797002317.195319,
+    "kod": "1090",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "hb_HBCV0000IINX1P",
     "baslik": "Lenovo Ideapad Slim 3 Intel Core 5 320 16GB 512GB SSD Windows 11 Home 15.3\"  Taşınabilir Bilgisayar 83RR00J5TR",
     "magaza": "HEPSIBURADA",
@@ -824,19 +838,5 @@
     "son_ts": 1796870909.616989,
     "kod": "1034",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "ty_8f68886f04a0",
-    "baslik": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 95205.64,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
-    "img_url": "https://cdn.dsmcdn.com/ty129/product/media/images/20210615/10/101119489/188984286/1/1_org_zoom.jpg",
-    "son_ts": 1796868241.6115146,
-    "kod": "1020",
-    "kategori_ad": "Diğer"
   }
 ]
