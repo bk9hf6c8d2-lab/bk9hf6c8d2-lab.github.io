@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "amz_B0GFG7GVRG",
+    "baslik": "Camper Peu Serra Siyah Erkek Bot CMPK300561-004 CMP.001",
+    "magaza": "AMAZON",
+    "kategori": "moda_outdoor",
+    "fiyat": 13499.25,
+    "eski_fiyat": 0.0,
+    "indirim": 19,
+    "url": "https://www.amazon.com.tr/dp/B0GFG7GVRG",
+    "img_url": "https://m.media-amazon.com/images/I/81xOZkaXA9L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796965477.5736551,
+    "kod": "1078",
+    "kategori_ad": "Moda & Outdoor"
+  },
+  {
     "urun_id": "amz_B09QD281F1",
     "baslik": "Hawk Gaming Chair FAB V5 Oyuncu Koltuğu",
     "magaza": "AMAZON",
@@ -824,19 +838,5 @@
     "son_ts": 1796850511.1137707,
     "kod": "1011",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "ty_833fab86c744",
-    "baslik": "PHELSİUM Dökülme Karşıtı ve Geç Uzayan Saçlar için Yağlanma Karşıtı Onarıcı ve Besleyici Kemik İliği Bakım Şampuanı 500 ",
-    "magaza": "TRENDYOL",
-    "kategori": "market_sarf",
-    "fiyat": 279.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/phelsium/dokulme-karsiti-ve-gec-uzayan-saclar-icin-yaglanma-karsiti-onarici-ve-besleyici-kemik-iligi-bakim-sampuani-500-ml-p-905023641",
-    "img_url": "https://cdn.dsmcdn.com/ty1959/prod/QC_ENRICHMENT/20260921/01/3da63a26-8ed0-3895-a6d4-e70848c0eab0/1_org_zoom.jpg",
-    "son_ts": 1796850303.039191,
-    "kod": "1010",
-    "kategori_ad": "Market & Sarf"
   }
 ]
