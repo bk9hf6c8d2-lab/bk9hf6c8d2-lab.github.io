@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "tg_e7af4f93f717",
+    "baslik": "Melwiss Chocolate Sütlü Çikolata Sosu 330Gr",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 210.0,
+    "eski_fiyat": 0.0,
+    "indirim": 79,
+    "url": "https://sl.n11.com/n/vDvr2mL",
+    "img_url": "https://cdn1.telesco.pe/file/KU0Tg4UgpcpHGws2iNp6Et-5A7wzw0uqjPrAZcoJxm_hIckOkBgEybHdr1FZeyzT-IHn_5DUGX-u9IH96Ab2TuoF5uB-yu9WwQxQguJAJ2qsBCNAciJOPWHfqSsRibqESiNPeEqRqURqo2AA_4fw3LuOl3VKARBch7Y75lf66pNomMaIKRwELHOuu2rE1EVFQigIW987lnmLkOK9KWsEEEdlrWECqDF-_foKjA9T5wTErmDoQ-ZmCDNvgo1PP8CKDs_lntZ9wHW9XQkVe3lQvJTJkCZEUghMmSCHnyxttwoltIoqpqTkxq2A4ZSk856s6v_zHQs6-e6-zDdB895q1Q.jpg",
+    "son_ts": 1797003144.3569353,
+    "kod": "1091",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "hb_HBCV00007AW2FM",
     "baslik": "Casper Nirvana A80.1342-BV00X-V-S Intel Core i5 13420H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
     "magaza": "HEPSIBURADA",
@@ -823,20 +837,6 @@
     "img_url": "https://m.media-amazon.com/images/I/71Nd5rkJ5-L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796873629.022725,
     "kod": "1037",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "1727618610",
-    "baslik": "Rampage KL-R32 Ashina Kumaş Oyuncu Koltuğu",
-    "magaza": "IDEFIX",
-    "kategori": "teknoloji",
-    "fiyat": 7801.17,
-    "eski_fiyat": 0.0,
-    "indirim": 21,
-    "url": "https://www.idefix.com/rampage-kl-r32-ashina-ust-seviye-terletmez-kumas-metal-ayak-mavi-gaming-oyuncu-koltugu-p-30091531",
-    "img_url": "https://cdn.akakce.com/x/rampage/rampage-kl-r32-ashina-kumas.jpg",
-    "son_ts": 1796870909.616989,
-    "kod": "1034",
     "kategori_ad": "Teknoloji"
   }
 ]
