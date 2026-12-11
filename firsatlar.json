@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV0000IIOC85",
+    "baslik": "Lenovo Ideapad Slim 3 AMD Ryzen 7 5825U 16GB 1TB SSD Freedos 15.6\" Taşınabilir Bilgisayar 82XM00U7TX",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 41346.04,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-amd-ryzen-7-5825u-16gb-1tb-ssd-freedos-15-6-tasinabilir-bilgisayar-82xm00u7tx-p-HBCV0000IIOC85",
+    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002133464165.jpg",
+    "son_ts": 1796999591.7851295,
+    "kod": "1083",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "hb_HBCV00008YPL3K",
     "baslik": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
     "magaza": "HEPSIBURADA",
@@ -109,20 +123,6 @@
     "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002134103202.jpg",
     "son_ts": 1796995119.2546928,
     "kod": "1084",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000IIOC85",
-    "baslik": "Lenovo Ideapad Slim 3 AMD Ryzen 7 5825U 16GB 1TB SSD Freedos 15.6\" Taşınabilir Bilgisayar 82XM00U7TX",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 41346.04,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-amd-ryzen-7-5825u-16gb-1tb-ssd-freedos-15-6-tasinabilir-bilgisayar-82xm00u7tx-p-HBCV0000IIOC85",
-    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002133464165.jpg",
-    "son_ts": 1796995114.1523213,
-    "kod": "1083",
     "kategori_ad": "Teknoloji"
   },
   {
