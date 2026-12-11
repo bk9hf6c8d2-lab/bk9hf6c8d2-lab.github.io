@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV0000Q9O3ZU",
+    "baslik": "Acer Aspire Lite AL15 AMD Ryzen 5 7430U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar NX.DJVEY.001",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 32999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.hepsiburada.com/acer-aspire-lite-al15-amd-ryzen-5-7430u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-nx-djvey-001-p-HBCV0000Q9O3ZU",
+    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110003083984881.jpg",
+    "son_ts": 1796995211.6576755,
+    "kod": "1081",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "hb_HBCV0000826X64",
     "baslik": "Casper Nirvana A80.1362-BV00X-V-S Intel Core i7 13620H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
     "magaza": "HEPSIBURADA",
@@ -81,20 +95,6 @@
     "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002993413551.jpg",
     "son_ts": 1796995109.17664,
     "kod": "1082",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000Q9O3ZU",
-    "baslik": "Acer Aspire Lite AL15 AMD Ryzen 5 7430U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar NX.DJVEY.001",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 32999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/acer-aspire-lite-al15-amd-ryzen-5-7430u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-nx-djvey-001-p-HBCV0000Q9O3ZU",
-    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110003083984881.jpg",
-    "son_ts": 1796995103.5373182,
-    "kod": "1081",
     "kategori_ad": "Teknoloji"
   },
   {
