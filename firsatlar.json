@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV0000IINX1P",
+    "baslik": "Lenovo Ideapad Slim 3 Intel Core 5 320 16GB 512GB SSD Windows 11 Home 15.3\"  Taşınabilir Bilgisayar 83RR00J5TR",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 41863.47,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-5-320-16gb-512gb-ssd-windows-11-home-15-3-tasinabilir-bilgisayar-83rr00j5tr-p-HBCV0000IINX1P",
+    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002134103202.jpg",
+    "son_ts": 1797001348.5825658,
+    "kod": "1084",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "hb_HBCV0000IIOC85",
     "baslik": "Lenovo Ideapad Slim 3 AMD Ryzen 7 5825U 16GB 1TB SSD Freedos 15.6\" Taşınabilir Bilgisayar 82XM00U7TX",
     "magaza": "HEPSIBURADA",
@@ -109,20 +123,6 @@
     "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
     "son_ts": 1796995124.620054,
     "kod": "1085",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000IINX1P",
-    "baslik": "Lenovo Ideapad Slim 3 Intel Core 5 320 16GB 512GB SSD Windows 11 Home 15.3\"  Taşınabilir Bilgisayar 83RR00J5TR",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 41863.47,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-5-320-16gb-512gb-ssd-windows-11-home-15-3-tasinabilir-bilgisayar-83rr00j5tr-p-HBCV0000IINX1P",
-    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002134103202.jpg",
-    "son_ts": 1796995119.2546928,
-    "kod": "1084",
     "kategori_ad": "Teknoloji"
   },
   {
