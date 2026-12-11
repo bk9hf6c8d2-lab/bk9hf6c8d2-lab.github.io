@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "amz_B0HR615LFB",
+    "baslik": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+    "magaza": "AMAZON",
+    "kategori": "ev_yasam",
+    "fiyat": 27999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 10,
+    "url": "https://www.amazon.com.tr/dp/B0HR615LFB",
+    "img_url": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1796997767.444042,
+    "kod": "1089",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
     "urun_id": "hb_HBV000018JGZT",
     "baslik": "HP 653 Black Siyah Kartuş 3YM75AE",
     "magaza": "HEPSIBURADA",
@@ -823,20 +837,6 @@
     "img_url": "https://cdn.dsmcdn.com/ty129/product/media/images/20210615/10/101119489/188984286/1/1_org_zoom.jpg",
     "son_ts": 1796868241.6115146,
     "kod": "1020",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1063685552",
-    "baslik": "MSI RTX 5060 TI 16G Shadow 2X OC Plus G506T-16S2CP 128 Bit GDDR7 16 GB Ekran Kartı",
-    "magaza": "HEPSİBURADA",
-    "kategori": "diger",
-    "fiyat": 41359.06,
-    "eski_fiyat": 0.0,
-    "indirim": 23,
-    "url": "https://www.hepsiburada.com/msi-vga-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-rtx5060ti-16gb-gddr7-128b-dx12-pcie-5-0-x16-3xdp-1xhdmi-p-HBCV00009JQZK2",
-    "img_url": "https://cdn.akakce.com/x/msi/msi-rtx-5060-ti-16g-shadow-2x-oc-plus-g506t-16s2cp-128-bit-gddr7-16-gb.jpg",
-    "son_ts": 1796868236.3537638,
-    "kod": "1035",
     "kategori_ad": "Diğer"
   }
 ]
